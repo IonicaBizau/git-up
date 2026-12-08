@@ -53,7 +53,8 @@ console.log(gitUp("https://github.com/IonicaBizau/node-parse-url.git"));
 
 ## :memo: Documentation
 
-### `gitUp(input)`
+### `gitUp(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Parses the input url.
 
 #### Params
@@ -61,6 +62,7 @@ Parses the input url.
 
 #### Return
 - **Object** An object containing the following fields:
+
  - `protocols` (Array): An array with the url protocols (usually it has one element).
  - `port` (String): The domain port.
  - `resource` (String): The url domain (including subdomains).
